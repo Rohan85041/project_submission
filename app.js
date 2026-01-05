@@ -4,10 +4,10 @@ dotenv.config();
 const app=express();
 const port=process.env.port  
 
-  //port is configured
+  //port is  configured
 
 app.use(express.json());   //middleware
-
+//product route
 let products = [
   { id: 1, name: 'Laptop', price:50000 },
   { id: 2, name: 'Phone', price: 20000 }
